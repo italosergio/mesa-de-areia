@@ -6,4 +6,6 @@ Site fictício de restaurante à beira-mar em Barreirinhas, nos Lençóis Maranh
 Abra `index.html` no navegador ou publique a pasta em qualquer hospedagem estática (Vercel, Netlify, GitHub Pages).
 
 ## Estrutura
-- `index.html` — site completo em arquivo único (HTML, CSS, JS e imagens embutidos).
+- `index.html` — página completa (HTML, CSS e JS; fotos menores embutidas).
+- `images/experiencia-por-do-sol.webp` — fundo da seção Experiência em super HD (1920×1080, WebP).
+- `favicon.svg` — ícone do site (sol coral e duna em teal/areia, fundo transparente).
