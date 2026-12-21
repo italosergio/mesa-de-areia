@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Mesa de Areia</title>
+  <!-- Sol coral sobre a duna: identidade teal / coral / areia, fundo transparente -->
+  <circle cx="44" cy="17" r="8.5" fill="#d96f4e"/>
+  <path d="M6 52 L20 26 L30 42 L39 30 L50 52 Z" fill="#0d3b3a"/>
+  <path d="M6 52 L20 26 L30 42 L25.5 52 Z" fill="#e8d9bd"/>
+  <path d="M4 57.5 Q14 53.5 24 57.5 T44 57.5 T60 57.5" fill="none" stroke="#0d3b3a" stroke-width="3.4" stroke-linecap="round"/>
+</svg>
